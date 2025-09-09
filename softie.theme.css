@@ -1,0 +1,357 @@
+/**
+ * @name Softie
+ * @author namitape
+ * @version 1.0.0
+ * @description 手触りのあるDiscordテーマ
+ * @source 
+ * @invite 
+*/
+
+/*------------------------------変数------------------------------*/
+
+:root {
+    --trans: rgba(59, 59, 66, 0.1);
+    --shadow: 0px 1px 0px rgba(255, 255, 255, 0.117) inset, 0px 0px 20px rgba(0, 0, 0, 0.1);
+    --shadow-divider: 0px -1px 0px rgba(0, 0, 0, 0.203);
+    --blur: 30px
+}
+
+/*------------------------フォント関連--------------------------------*/
+
+* /*全て*/{ 
+    font-family: "SF Pro Rounded","源柔ゴシック" !important;
+    letter-spacing: 0.2px !important;
+}
+
+
+/*---------------------ウインドウを透明に--------------------------------*/
+
+.bg__960e4 {
+    background: transparent !important;
+}
+.app__160d8,
+    #app-mount,
+    body {
+        background-color: rgba(44, 45, 50, 0.274);
+    }
+.wrapper_ef3116 {
+    background: transparent !important;
+}
+
+/*---------------------要らないものを消す--------------------------------*/
+
+.trailing_c38106 /*ウインドウ右上のアイコン*/{
+    display: none;
+}
+.children__9293f:after /*チャンネル見出しが長すぎる時のためのグラデーション*/{
+    background: transparent !important;
+}
+.sidebar_c48ade:after /* サーバーリストとチャンネルリストの下の影*/ {
+    display: none;
+}
+
+/*----------------------------------光ゾーン-----------------------------------*/
+
+.ownerIcon__5d473 /*サーバー所有者アイコン*/{
+    filter: drop-shadow(0px 0px 8px rgba(202, 159, 107, 0.8)); 
+}
+.reactionMe__23977 /*自分がリアクションしたもの*/{
+    filter: drop-shadow(0px 0px 20px rgba(88, 101, 242, 1));
+    transition: .3s;
+}
+.anchor_edefb8 /*リンク*/{
+    filter: drop-shadow(0px 0px 5px rgba(88, 101, 242, 1));
+}
+
+/*----------------------------------全体-----------------------------------*/
+
+.menu_c1e9c4 /*右クリック時のメニュー*/ {
+    background-color: var(--trans);
+    backdrop-filter: blur(var(--blur));
+    box-shadow: var(--shadow), 0px 20px 20px rgba(0, 0, 0, 0.2); 
+}
+.sidebar_c48ade /*サーバー欄、チャンネル欄のグループ*/ {
+    overflow: visible;
+}
+.chipletContainerInner__10651 /*サーバータグ*/{
+    box-shadow: var(--shadow);
+}
+.content_c48ade /*全体を囲むもの*/{
+    padding-right: 10px;
+    padding-bottom: 10px;
+}
+/*----------------------------------サーバーリスト-----------------------------------*/
+
+.svg_cc5dd2 /*サーバーアイコンを囲むSVG*/{
+    box-shadow: var(--shadow), 0px 10px 20px rgba(0, 0, 0, 0.2);
+    overflow: hidden !important;
+    border-radius: 15px;  
+}
+.folderGuildsList__48112 /*開いたサーバーフォルダのサーバー部分の背景*/{
+    gap: 10px !important;
+    overflow: visible;
+}
+.wrapper_ef3116 /*サーバー欄のグラデーション*/{
+    margin-bottom: 0px;
+    overflow: visible;
+    mask: linear-gradient(180deg, rgba(0, 0, 0, 0), black 5%, black 80%, rgba(0, 0, 0, 0));
+}
+.page_c48ade /*サーバー欄の後ろにあるもの*/{
+    border-bottom-right-radius: 12px;
+    border-top-right-radius: 12px;
+
+    box-shadow: 0px 0px 50px rgba(0, 0, 0, 0.3);
+    z-index: 0;
+    
+    border-bottom: 2px solid var(--app-border-frame);
+    border-top: 2px solid var(--app-border-frame);
+    border-right: 2px solid var(--app-border-frame);
+}
+.scroller_ef3116 /*サーバーリスト*/ {
+    padding-top: 18px !important;
+    padding-bottom: 64px;
+}
+.name_f37cb1 /*サーバー名*/{
+    font-size: x-large;
+    text-shadow: 0px 3px 3px black;
+}
+/*----------------------------------チャンネルリスト-----------------------------------*/
+
+.panels_c48ade /*画面左下のユーザーパネル*/{
+    box-shadow: var(--shadow), 0px 5px 5px rgba(0, 0, 0, 0.229);
+    left: 90px;
+    width: calc(100% - var(--custom-panels-spacing)* 10);
+    bottom: 10px;
+}
+.link__2ea32 /*サイドバーの全てのチャンネル*/{
+    transition: 0s !important;
+}
+.name__2ea32 /*サイドバーの全てのチャンネルのテキスト*/{
+    transition: .3s !important;
+}
+.selectedChannel_c69b6d .link__2ea32 /*サイドバーの選択しているチャンネル*/ {
+    background-color: rgba(255, 255, 255, 0.071);
+    box-shadow: var(--shadow);
+    transition: .2s !important;
+}
+.sectionDivider__629e4 /*チャンネルを分ける線*/{
+    box-shadow: var(--shadow-divider);
+}
+.container__2637a /*チャンネル欄の背景*/{
+    padding-bottom: 0px;
+}
+.sidebarList_c48ade /*チャンネル欄の後ろにあるもの*/{
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-right: 0px solid black !important;
+    /*border-bottom: 2px solid var(--app-border-frame);
+    border-top: 2px solid var(--app-border-frame);
+    border-left: 2px solid var(--app-border-frame);
+    border-right: 2px solid var(--app-border-frame);*/
+    mix-blend-mode: screen;
+    width: 334px !important;
+}
+.sidebarListRounded_c48ade /*チャンネル欄の後ろにあるもの2*/ {
+    border-bottom-left-radius: var(--radius-md);
+    z-index: 1;
+}
+.header_f37cb1 /*チャンネル欄のヘッダー*/{
+    z-index: 3;
+    border-bottom: none;
+}
+.scroller__629e4::after /*チャンネル欄のグラデーション*/{
+    content: "";
+    position: fixed;
+    height: auto;
+    bottom: 0px !important;
+    top: 50px !important;
+    z-index: 1;
+    inset: auto 0 0 0;
+    backdrop-filter: blur(0px);
+    background-color: var(--background-base-lowest);
+    /*background-color: linear-gradient(0deg, rgb(39, 40, 43), rgba(39, 40, 43, 0));*/
+    mask: linear-gradient(0deg, black 5%, transparent 20%,transparent 90%,black 100%);
+    pointer-events: none;
+}
+.content__99f8c /*スクロールするチャンネル欄*/{
+    padding-top: 10px;
+    padding-bottom: 128px;
+}
+/*----------------------------------チャット欄-----------------------------------*/
+
+.popover_f84418 /*メッセージホバー時のポップアップ*/ {
+    background-color: var(--trans);
+    backdrop-filter: blur(7px);
+    box-shadow: var(--shadow), 0px 10px 20px rgba(0, 0, 0, 0.3) !important;
+}
+.contentWrapper__08434 /*メッセージ入力欄横の絵文字ピックアップ*/ {
+    background-color: var(--trans);
+    backdrop-filter: blur(var(--blur));
+    box-shadow: var(--shadow);   
+}
+.wrapper__14245 /*メッセージ入力欄横の絵文字ピックアップのテキストの背景*/{
+    background: transparent !important;
+}
+.emojiPicker_c0e32c {
+    background: transparent !important;
+    background-color: var(--trans);
+    backdrop-filter: blur(12px);
+}
+.followButton_f75fb0 /*アナウンスチャンネルのフォローボタン*/ {
+    box-shadow: var(--shadow);
+}
+.reactionBtn__23977 /*リアクションを付け加えるボタン*/{
+    box-shadow: var(--shadow);
+}
+.reaction__23977 /*リアクション*/{
+    box-shadow: var(--shadow);
+    transition: .3s;
+ }
+
+ .avatar_c19a55 /*チャット画面のユーザーアイコン*/ {
+    box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.214);
+}
+.scrollableContainer__74017 /*チャット画面のテキスト打ち込み欄*/ {
+    box-shadow: var(--shadow);
+    background-color: var(--trans);
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+}
+.channelTextArea_f75fb0 /*チャット画面のテキスト打ち込み欄2*/ {
+    background-color: var(--trans);
+    margin-bottom: 10px;
+    border-radius: 30px;
+    box-shadow: 0px 20px 30px rgba(0, 0, 0, 0.417);
+}
+.divider__5126c /*チャット欄の線*/ {
+    border-top-width: 2px;
+}
+.unreadPill__908e2 /*新規の　小さな表示*/ {
+    box-shadow: -5px 0px 50px rgb(218, 62, 68);
+}
+.scroller__36d07 /*チャット欄の背景*/{
+    overflow-x: visible;
+}
+.message__5126c /*メッセージ*/{
+    border-bottom-right-radius: 24px;
+    border-top-right-radius: 24px;
+    transition: .2s;
+}
+.mentioned__5126c::before /*メンションされたメッセージの左の線*/{
+    box-shadow: 0px 0px 60px var(--info-warning-foreground),
+                0px 0px 50px var(--info-warning-foreground),
+                0px 0px 40px var(--info-warning-foreground),
+                0px 0px 30px var(--info-warning-foreground),
+                0px 0px 20px var(--info-warning-foreground),
+                0px 0px 10px var(--info-warning-foreground);
+}
+.messagesWrapper__36d07 /*チャット欄の背景（動かない）*/{
+    position: static;
+}
+.messagesWrapper__36d07::after /*チャット欄のグラデーション*/{
+    content: "";
+    position: fixed;
+    top: 35px;
+    bottom: 12px;
+    left: 414px;
+    right: 12px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+
+    z-index: 1;
+    background-color: var(--background-surface-high);
+    /*background: linear-gradient(0deg, rgb(39, 40, 43), rgba(39, 40, 43, 0));*/
+    mask: linear-gradient(0deg, black 0%, transparent 15%,transparent 80%,black 96%);
+    backdrop-filter: blur(3px);
+    pointer-events: none;
+}
+.themed__9293f /*チャット欄のヘッダー*/{
+    background: none !important;
+    border: none;
+}
+.scrollerInner__36d07 /*チャット欄の背景*/{
+    padding-bottom: 80px;
+}
+.searchBar__97492  /*右上の検索バー*/{
+    backdrop-filter: blur(10px);
+}
+.typing_b88801 /*タイピング表示位置*/{
+    padding-bottom: 69px;
+    background-color: red !important;
+}
+.typingDots_b88801 /*タイピング表示*/{
+    border-radius: 50px;
+    backdrop-filter: blur(5px);
+    height: 24px;
+    width: fit-content;
+    flex: none !important;
+    background-color: rgba(50, 51, 57, 0.238);
+    border: 2px solid rgba(255, 255, 255, 0.09);
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.newMessagesBar__0f481 /*新しいメッセージ*/{
+    top: 50px;
+    border-radius: 50px;
+    box-shadow: var(--shadow), 0px 0px 30px rgba(87, 101, 242, 0.361);
+}
+.messagesPopoutWrap__45690 /*ピン留めされたメッセージ*/{
+    backdrop-filter: blur(10px);
+}
+
+/* テキスト　*/
+.messageContent_c19a55 {
+    padding-bottom: 6px;
+    padding-top: 6px;
+    line-height: 1.7;
+}
+
+
+/*----------------------------------メンバーリスト-----------------------------------*/
+
+.members_c8ffbb /*メンバー欄の背景*/{
+    padding-top: 40px;
+    border-top-right-radius: var(--radius-md);
+    border-bottom-right-radius: var(--radius-md);
+}
+.member__5d473 /*メンバー単体*/{
+    transition: .3s ;
+}
+
+/*----------------------------------フレンドリスト-----------------------------------*/
+
+.actionButton_f8fa06 /*フレンド画面のUIアイコン*/{
+    box-shadow: var(--shadow);
+}
+.item__133bf /*フレンド画面の上部ボタン*/{
+    box-shadow: var(--shadow);
+}
+
+/*----------------------------------プロフィール-----------------------------------*/
+
+.user-profile-popout /*プロフィールポップアップ*/ { 
+    background-color: var(--trans);
+    backdrop-filter: blur(var(--blur));
+    box-shadow: var(--shadow);
+}
+.button_fb7f94 /*プロフィールポップ右上のボタン*/{
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(3px);
+}
+.button__6af3a /*プロフィールを編集ボタン*/{
+    box-shadow: var(--shadow);
+}
+
+/*---------------------------------その他-----------------------------------*/
+
+.button_d5f3cd /* ？*/{
+    box-shadow: var(--shadow);
+    background-color: rgb(0, 255, 72) !important;
+}
+.content_f75fb0 /*？*/{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}
+
+
+
